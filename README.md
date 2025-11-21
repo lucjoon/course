@@ -47,7 +47,15 @@ Un jeu de course de voiture en ligne droite développé en HTML5, CSS3 et JavaSc
 | **SHIFT** | Activer le boost |
 | **Échap** | Fermer la boutique |
 
-## 🚀 Installation
+## 🌐 Jouer en Ligne
+
+Le jeu est disponible en ligne via GitHub Pages :
+
+**🎮 [Jouer maintenant](https://lucjoon.github.io/course/)**
+
+## 🚀 Installation Locale
+
+Si vous préférez jouer localement :
 
 1. Clonez le dépôt :
 ```bash
@@ -58,6 +66,16 @@ cd course
 2. Ouvrez `index.html` dans votre navigateur web
 
 C'est tout ! Aucune installation ou dépendance requise.
+
+## 📦 Déploiement sur GitHub Pages
+
+Pour déployer ce projet sur GitHub Pages :
+
+1. Allez dans les **Settings** de votre dépôt GitHub
+2. Cliquez sur **Pages** dans le menu de gauche
+3. Sous **Source**, sélectionnez la branche **main**
+4. Cliquez sur **Save**
+5. Votre site sera disponible à l'adresse : `https://lucjoon.github.io/course/`
 
 ## 📁 Structure du Projet
 
